@@ -1,0 +1,17 @@
+{
+  "dataset": "data/synthetic_weekly.csv",
+  "origins": [
+    "2026-03-07",
+    "2026-03-14",
+    "2026-03-21"
+  ],
+  "lags": [
+    1,
+    2
+  ],
+  "horizons": [
+    1,
+    2,
+    4
+  ]
+}

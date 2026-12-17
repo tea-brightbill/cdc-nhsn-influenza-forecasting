@@ -1,0 +1,5 @@
+# Research design
+
+The motivating question is whether pooling recent influenza admission trends helps predict reported near-term hospital admissions. The private project compares persistence, trailing four-week mean, ridge and Bayesian log-growth on common support, with candidate choice locked on development data before later rolling-origin evaluation. The nonlinear branch remained unevaluated.
+
+The baseline smoke test uses two fictional jurisdictions and deliberately small weekly sequences without model fitting. The separate advanced demonstration generates 413 observations over four fictional jurisdictions, fits ridge and a conjugate Bayesian log-growth illustration on development targets only, and evaluates both with persistence and a four-week mean on matched subsequent cases. Both demonstrations use horizons of 1, 2 and 4 weeks and assumed one- and two-week availability lags. The advanced report includes descriptive accuracy, predictive-interval coverage and support. Neither demonstration supports an empirical conclusion about accuracy, calibration or model preference.

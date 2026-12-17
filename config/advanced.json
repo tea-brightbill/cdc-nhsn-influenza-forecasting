@@ -1,0 +1,15 @@
+{
+  "scope": "SYNTHETIC",
+  "first_week": "2030-01-05",
+  "weeks": 104,
+  "development_last": 63,
+  "first_origin": 67,
+  "last_origin": 97,
+  "lags": [1, 2],
+  "horizons": [1, 2, 4],
+  "ridge_penalty": 1.0,
+  "prior_precision": [0.25, 1.0],
+  "inverse_gamma_shape": 2.0,
+  "inverse_gamma_scale": 0.1,
+  "levels": [0.5, 0.8, 0.95]
+}
